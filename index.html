@@ -1,0 +1,85 @@
+# Retry file creation
+file_path = "/mnt/data/index.html"
+with open(file_path, "w", encoding="utf-8") as f:
+    f.write("""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Vehicle listings + TikTok videos for Gabe from Warrensburg CDJR." />
+  <title>Gabe from CDJR | Vehicles + TikTok</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+      background: #0b1020;
+      color: #eaf0ff;
+      line-height: 1.5;
+    }
+    a { color: #79ffd7; text-decoration: none; }
+    .wrap { max-width: 900px; margin: auto; padding: 24px; }
+    h1, h2 { margin-top: 0; }
+    .card {
+      background: #111a33;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 8px 8px 0 0;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: #7aa7ff;
+      color: #06101a;
+      font-weight: 600;
+    }
+    .btn.secondary {
+      background: #79ffd7;
+    }
+    .item {
+      padding: 14px;
+      border-radius: 12px;
+      background: #0f1730;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      opacity: 0.7;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Gabe from Warrensburg CDJR</h1>
+      <p>Browse inventory and watch real walkaround videos on TikTok.</p>
+      <a class="btn" href="https://warrensburgcdjr.com/new-inventory" target="_blank">View Inventory</a>
+      <a class="btn secondary" href="https://www.tiktok.com/@gabefromcdjr" target="_blank">Watch TikTok</a>
+    </div>
+
+    <div class="card">
+      <h2>Featured Links</h2>
+      <div class="item">
+        <strong>🚗 New Vehicle Inventory</strong><br>
+        <a href="https://warrensburgcdjr.com/new-inventory" target="_blank">
+          Warrensburg CDJR Listings
+        </a>
+      </div>
+      <div class="item">
+        <strong>🎥 TikTok Walkarounds</strong><br>
+        <a href="https://www.tiktok.com/@gabefromcdjr" target="_blank">
+          @gabefromcdjr
+        </a>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 Gabe from CDJR
+    </footer>
+  </div>
+</body>
+</html>""")
+
+file_path
